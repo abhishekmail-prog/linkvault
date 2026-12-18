@@ -12,7 +12,7 @@ import java.util.List;
 
 @Entity
 @Table(name = "users")
-class User {
+public class User {
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	private Long id;
@@ -53,20 +53,24 @@ class User {
 	@OneToMany(mappedBy = "user")
 	private List<Link> links;
 
-	User() {
+	public User() {
 	}
 
-	User(String username, String email, String passwordHash) {
+	public User(String username, String email, String passwordHash) {
 		this.username = username;
 		this.email = email;
 		this.passwordHash = passwordHash;
 	}
 
-	Long getId() {
+	public Long getId() {
 		return id;
 	}
 
-	String getUsername() {
+	public String getUsername() {
 		return username;
+	}
+
+	public String getEmail() {
+		return email;
 	}
 }

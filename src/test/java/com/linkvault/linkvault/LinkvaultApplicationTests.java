@@ -21,7 +21,7 @@ class LinkvaultApplicationTests {
 	void contextLoads() {
 	}
 
-	// Verifies that  a user can be persisted and retreived from the database.
+	// Verifies that a user can be persisted and retreived from the database.
 	@Test
 	@Transactional
 	void shouldSaveAndRetrieveUser() {
